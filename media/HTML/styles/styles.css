@@ -1,0 +1,84 @@
+/* ===========================
+   CSS Selector Reference
+   =========================== */
+
+/* ---------------------------
+   Element Selector
+   ---------------------------
+   Targets all <p> elements */
+p {
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* ---------------------------
+   Class Selector
+   ---------------------------
+   Targets any element with class="highlight" */
+.highlight {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+/* ---------------------------
+   ID Selector
+   ---------------------------
+   Targets the element with id="main-header" */
+#main-header {
+    font-size: 32px;
+    text-align: center;
+    color: #0044cc;
+}
+
+/* ---------------------------
+   Group Selector
+   ---------------------------
+   Targets multiple elements: all <h1>, <h2>, <h3> */
+h1, h2, h3 {
+    font-family: 'Arial', sans-serif;
+    margin-bottom: 10px;
+}
+
+/* ---------------------------
+   Descendant Selector
+   ---------------------------
+   Targets <span> inside <p> elements */
+p span {
+    color: red;
+    font-style: italic;
+}
+
+/* ---------------------------
+   Pseudo-class Selector
+   ---------------------------
+   Targets links when hovered */
+a:hover {
+    color: orange;
+    text-decoration: underline;
+}
+
+/* ---------------------------
+   Attribute Selector
+   ---------------------------
+   Targets input elements with type="text" */
+input[type="text"] {
+    border: 1px solid #ccc;
+    padding: 5px;
+}
+
+/* ---------------------------
+   Universal Selector
+   ---------------------------
+   Targets all elements */
+* {
+    box-sizing: border-box; /* Recommended for layout consistency */
+}
+
+/* ---------------------------
+   Child Selector
+   ---------------------------
+   Targets direct children <li> of <ul> */
+ul > li {
+    margin-bottom: 5px;
+}
